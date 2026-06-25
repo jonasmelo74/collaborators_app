@@ -72,7 +72,12 @@ fun CollaboratorForm(
 
         if (selected == null) {
             Button(
-                onClick = { onSubmit(name, email, level) },
+                onClick = {
+                    onSubmit(name, email, level)
+                    name = ""
+                    email = ""
+                    level = Level.ADMINISTRATIVO
+                },
                 enabled = canSubmit,
                 colors = ButtonDefaults.buttonColors(containerColor = CadastrarEditarButtonColor),
                 modifier = Modifier.fillMaxWidth(),
