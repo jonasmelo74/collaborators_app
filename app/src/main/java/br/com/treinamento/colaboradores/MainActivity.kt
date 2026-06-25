@@ -6,8 +6,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
 import androidx.compose.ui.Modifier
+import br.com.treinamento.colaboradores.ui.CollaboratorScreen
 import br.com.treinamento.colaboradores.ui.theme.ColaboradoresAppTheme
 
 class MainActivity : ComponentActivity() {
@@ -17,7 +17,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             ColaboradoresAppTheme {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    Text("Colaboradores")
+                    CollaboratorScreen()
                 }
             }
         }
